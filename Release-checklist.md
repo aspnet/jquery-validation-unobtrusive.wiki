@@ -8,3 +8,7 @@
 - [ ] **NuGet RELEASE:** Reach out to @muratg to publish the .nupkg (created in the root directory after running ".\build.cmd") to NuGet
 
 - [ ] **Microsoft AJAX CDN RELEASE:** Reach out to the owners of Microsoft CDN to host the scripts on it (contact @Eilon for info)
+
+- [ ] Update aspnet/templating with the new version when available on AJAX CDN
+
+- [ ] Update aspnet/identity with the new version when available on AJAX CDN
