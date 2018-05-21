@@ -1,12 +1,12 @@
-- [ ] To stage for a release, bump up the version number in the "version.props" file in the root directory, depending on the type of release (patch vs minor vs major)
+- [ ] To stage for a release, bump up the version number in the **version.props** file in the root directory, depending on the type of release (patch vs minor vs major)
 
-- [ ] Run ".\build.cmd" (see README for more info). You should see the output generated under `artifacts\build` folder.
+- [ ] Run **.\build.cmd** (see README for more info). You should see the output generated under **artifacts\build** folder.
 
-- [ ] **npm RELEASE:** Run "npm publish" in the root directory
+- [ ] **npm RELEASE:** Run **npm publish** in the root directory
 
 - [ ] **cdnjs RELEASE:** cdnjs will pick up the new released version from npmjs in around 12 hours. https://github.com/maruilian11/cdnjs/blob/master/ajax/libs/jquery-validation-unobtrusive/package.json#L24 adds an npm hook that updates the cdnjs after an npm release.
 
-- [ ] **NuGet RELEASE:** Reach out to @muratg to publish the .nupkg (created in the root directory after running ".\build.cmd") to NuGet
+- [ ] **NuGet RELEASE:** Reach out to @muratg to publish the .nupkg (created in the **artifacts\build** directory after running ".\build.cmd") to NuGet
 
 - [ ] **Microsoft AJAX CDN RELEASE:** Reach out to the owners of Microsoft CDN to host the scripts on it (contact @Eilon for info)
 
