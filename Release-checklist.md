@@ -12,3 +12,5 @@
 - [ ] Update aspnet/templating with the new version when available on AJAX CDN
 
 - [ ] Update aspnet/identity with the new version when available on AJAX CDN
+
+- [ ] Make sure to create a git tag for the version which was release.
