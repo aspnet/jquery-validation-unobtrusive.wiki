@@ -12,10 +12,16 @@
 
 - [ ] **Microsoft AJAX CDN RELEASE:** Reach out to the owners of Microsoft CDN to host the scripts on it (contact @Eilon for info)
 
+- [ ] Make sure to create a git tag for the version which was release.
+
+- [ ] Verify the files are available on AJAX CDN
+
+      - https://ajax.aspnetcdn.com/ajax/jquery.validation.unobtrusive/[version-here]/jquery.validate.unobtrusive.js
+      - https://ajax.aspnetcdn.com/ajax/jquery.validation.unobtrusive/[version-here]/jquery.validate.unobtrusive.min.js
+
 - [ ] Update **aspnet/templating** with the new version when available on AJAX CDN and also update the fallback source folders accordingly.
 
 - [ ] Update **aspnet/identity** with the new version when available on AJAX CDN and also update the fallback source folders accordingly.
 
 - [ ] Update **aspnet/scaffolding** with the new version when available on AJAX CDN and also update the fallback source folders accordingly.
 
-- [ ] Make sure to create a git tag for the version which was release.
