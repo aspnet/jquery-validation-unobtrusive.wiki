@@ -1,8 +1,6 @@
 - [ ] To stage for a release, bump up the version number in the "version.props" file in the root directory, depending on the type of release (patch vs minor vs major)
 
-- [ ] Run ".\build.cmd" on Powershell to automatically update "package.json" and create a ".nupkg" file.(see README for more info)
-
-- [ ] Copy the generated .nupkg file in a well known 'drops' folder. Copy the contents of 'dist' folder to the well known 'drops' folder (these files would be required to be published to CDN).
+- [ ] Run ".\build.cmd" (see README for more info). You should see the output generated under `artifacts\build` folder.
 
 - [ ] **npm RELEASE:** Run "npm publish" in the root directory
 
