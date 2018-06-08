@@ -17,6 +17,8 @@
       - https://ajax.aspnetcdn.com/ajax/jquery.validation.unobtrusive/[version-here]/jquery.validate.unobtrusive.js
       - https://ajax.aspnetcdn.com/ajax/jquery.validation.unobtrusive/[version-here]/jquery.validate.unobtrusive.min.js
 
+- [ ] Verify that the documentation for these new urls are updated here https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview#aspnet-mvc-releases-on-the-cdn
+
 - [ ] Update **aspnet/templating** with the new version when available on AJAX CDN and also update the fallback source folders accordingly.
 
 - [ ] Update **aspnet/identity** with the new version when available on AJAX CDN and also update the fallback source folders accordingly.
