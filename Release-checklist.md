@@ -8,14 +8,7 @@
 
 - [ ] **NuGet RELEASE:** Reach out to Artak to publish the .nupkg (created in the **artifacts\build** directory after running ".\build.cmd") to NuGet. For now we'll have to get @joeloff to sign these packages first, but we'll eventually need to create a better workflow.
 
-- [ ] **Microsoft AJAX CDN RELEASE:** Reach out to the owners of Microsoft CDN to host the scripts on it (contact @Eilon for info)
-
 - [ ] Make sure to create a git tag for the version which was release.
-
-- [ ] Verify the files are available on AJAX CDN
-
-      - https://ajax.aspnetcdn.com/ajax/jquery.validation.unobtrusive/[version-here]/jquery.validate.unobtrusive.js
-      - https://ajax.aspnetcdn.com/ajax/jquery.validation.unobtrusive/[version-here]/jquery.validate.unobtrusive.min.js
 
 - [ ] Verify that the documentation for these new urls are updated here https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview#aspnet-mvc-releases-on-the-cdn
 
