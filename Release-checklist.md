@@ -6,7 +6,7 @@
 
 - [ ] **cdnjs RELEASE:** cdnjs will pick up the new released version from npmjs in around 12 hours. https://github.com/maruilian11/cdnjs/blob/master/ajax/libs/jquery-validation-unobtrusive/package.json#L24 adds an npm hook that updates the cdnjs after an npm release.
 
-- [ ] **NuGet RELEASE:** Reach out to Artak to publish the .nupkg (created in the **artifacts\build** directory after running ".\build.cmd") to NuGet. For now we'll have to get @joeloff to sign these packages first, but we'll eventually need to create a better workflow.
+- [ ] **NuGet RELEASE:** Reach out to @mkArtakMSFT to publish the .nupkg (created in the **artifacts\build** directory after running ".\build.cmd") to NuGet. For now we'll have to get @joeloff to sign these packages first, but we'll eventually need to create a better workflow.
 
 - [ ] Make sure to create a git tag for the version which was release.
 
