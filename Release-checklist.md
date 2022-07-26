@@ -10,6 +10,8 @@
 
 - [ ] Make sure to create a git tag for the version which was release.
 
+- [ ] Let @ChrisSfanos know about a new version so that he publishes the update to [https://ajax.aspnetcdn.com](https://ajax.aspnetcdn.com). 
+
 - [ ] Verify that the documentation for these new urls are updated here https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview#aspnet-mvc-releases-on-the-cdn
 
 - [ ] Update **aspnet/templating** with the new version when available on AJAX CDN and also update the fallback source folders accordingly.
